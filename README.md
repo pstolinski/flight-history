@@ -54,3 +54,4 @@ latest OurAirports CSVs (see `scripts/build-airports.mjs`), which regenerates
 - **↵** again commits the leg, draws the arc, and returns focus to **FROM**
   for the next leg — heads-down entry, no mouse required
 - **⌫** on an empty TO field steps back to FROM; **Esc** clears
+# flight-history
